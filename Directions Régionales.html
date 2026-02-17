@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIRECTION REGIONALES</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        header{
+            background-color: white;
+        }
+        header a {
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        caption {
+            font-size: 1.5em;
+            margin: 10px;
+            color: #333;
+        }
+
+        th {
+            background-color: #088a42;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        td {
+            background-color: white;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover td {
+            background-color: #e9ecef;
+        }
+
+        .btn-primary .retour {
+            background-color: #007bff;
+        }
+
+        @media (max-width: 600px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+                width: 100%;
+            }
+
+            th {
+                position: absolute;
+                top: -9999px;
+                left: -9999px;
+            }
+
+            tr {
+                margin-bottom: 15px;
+                border-bottom: 2px solid #ddd;
+            }
+
+            td {
+                text-align: right;
+                padding-left: 50%;
+                position: relative;
+            }
+
+            td::before {
+                position: absolute;
+                left: 0;
+                width: 50%;
+                padding-left: 10px;
+                white-space: nowrap;
+                font-weight: bold;
+            }
+
+            td:nth-of-type(1)::before { content: "NOMS ET PRENOMS"; }
+            td:nth-of-type(2)::before { content: "FONCTIONS"; }
+            td:nth-of-type(3)::before { content: "LOGINS"; }
+            td:nth-of-type(4)::before { content: "CONTACTS TEL"; }
+            td:nth-of-type(5)::before { content: "LOCALISATION"; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="repertoire.html"> 
+            <i class="bi bi-arrow-return-left"></i> 
+        </a>
+     </header>
+     <center><h2>DIRECTIONS REGIONALES</h2></center>
+    <table border="1">
+        
+        <tr>
+            <th>NOMS ET PRENOMS</th>
+            <th>FONCTIONS</th>
+            <th>LOGINS</th>
+            <th>CONTACTS TEL</th>
+            <th>LOCALISATION</th>
+        </tr>
+        <tr>
+            <td>ABENAN GENEVIEVE TAH</td>
+            <td>DR</td>
+            <td>c.potey@salubrite.gouv.ci</td>
+            <td>0748480583</td>
+            <td>ABENGOUROU</td>
+        </tr>
+        <tr>
+            <td>AKO YAO EPOUSE LAMINE</td>
+            <td>DR</td>
+            <td>t.tehua@tourisme.gouv.ci</td>
+            <td>0707588258</td>
+            <td>ABIDJAN NORD</td>
+        </tr>
+        <tr>
+            <td>BEATRICE ASSUE</td>
+            <td>DR</td>
+            <td>b.assue@tourisme.gouv.ci</td>
+            <td>0708875600</td>
+            <td>ABIDJAN SUD</td>
+        </tr>
+        <tr>
+            <td>DESIRE KAMENAN</td>
+            <td>DR</td>
+            <td>de.kamenan@tourisme.gouv.ci</td>
+            <td>0708521993</td>
+            <td>ODIENNE</td>
+        </tr>
+        <tr>
+            <td>JULES-DAMAS SARAKA</td>
+            <td>DR</td>
+            <td>d.saraka@tourisme.gouv.ci</td>
+            <td>0747571759</td>
+            <td>BONDOUKOU</td>
+        </tr>
+        <tr>
+            <td>PELAOUOTERI KONE</td>
+            <td>DR</td>
+            <td>pela.kone@tourisme.gouv.ci</td>
+            <td>0101031819</td>
+            <td>KORHOGO</td>
+        </tr>
+        <tr>
+            <td>LILIANE N'ZUE</td>
+            <td>DR</td>
+            <td>l.djoke@tourisme.gouv.ci</td>
+            <td>0749074069</td>
+            <td>GRAND-BASSAM</td>
+        </tr>
+        <tr>
+            <td>MAHOUA F. COULIBALY EPSE SOUMAHORO</td>
+            <td>DR</td>
+            <td>co.soumahoro@tourisme.gouv.ci</td>
+            <td>0757010140</td>
+            <td>YAKRO</td>
+        </tr>
+        <tr>
+            <td>MOHAMED DOUMBIA</td>
+            <td>DR</td>
+            <td>moh.doumbia@tourisme.gouv.ci</td>
+            <td>0707672022</td>
+            <td>MAN</td>
+        </tr>
+        <tr>
+            <td>KOFFI SIRIKI KOBENA</td>
+            <td>DR</td>
+            <td>si.coulibaly@tourisme.gouv.ci</td>
+            <td>0505002627</td>
+            <td>BOUAKE</td>
+        </tr>
+        <tr>
+            <td>SOULEYMANE COULIBALY</td>
+            <td>DR</td>
+            <td>soul.coulibaly@tourisme.gouv.ci</td>
+            <td>0709955223</td>
+            <td>DALOA</td>
+        </tr>
+        <tr>
+            <td>N'DRI SUZANNE KOFFI née N'GORAN</td>
+            <td>DR</td>
+            <td>su.ngoran@tourisme.gouv.ci</td>
+            <td>0708860302</td>
+            <td>SAN-PEDRO</td>
+        </tr>
+        <tr>
+            <td>TANOH KOFFI TEHUA</td>
+            <td>DR</td>
+            <td>t.tehua@tourisme.gouv.ci</td>
+            <td>0707629852</td>
+            <td>SEGUELA</td>
+        </tr>
+    </table>
+</body>
+</html>
